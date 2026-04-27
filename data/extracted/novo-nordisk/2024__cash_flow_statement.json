@@ -1,0 +1,581 @@
+{
+  "statement": "cash_flow_statement",
+  "currency": "DKK",
+  "scale": "millions",
+  "periods": [
+    {
+      "label": "2024",
+      "end_date": "2024-12-31",
+      "duration_months": 12,
+      "is_restated": false
+    },
+    {
+      "label": "2023",
+      "end_date": "2023-12-31",
+      "duration_months": 12,
+      "is_restated": false
+    },
+    {
+      "label": "2022",
+      "end_date": "2022-12-31",
+      "duration_months": 12,
+      "is_restated": false
+    }
+  ],
+  "line_items": [
+    {
+      "label": "Net profit",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 100988.0
+        },
+        {
+          "period_index": 1,
+          "value": 83683.0
+        },
+        {
+          "period_index": 2,
+          "value": 55525.0
+        }
+      ]
+    },
+    {
+      "label": "Adjustment of non-cash items:",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": true,
+      "values": [
+        {
+          "period_index": 0,
+          "value": null
+        },
+        {
+          "period_index": 1,
+          "value": null
+        },
+        {
+          "period_index": 2,
+          "value": null
+        }
+      ]
+    },
+    {
+      "label": "Income taxes in the income statement",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 26203.0
+        },
+        {
+          "period_index": 1,
+          "value": 20991.0
+        },
+        {
+          "period_index": 2,
+          "value": 13537.0
+        }
+      ]
+    },
+    {
+      "label": "Depreciation, amortisation and impairment losses",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 19107.0
+        },
+        {
+          "period_index": 1,
+          "value": 9413.0
+        },
+        {
+          "period_index": 2,
+          "value": 7362.0
+        }
+      ]
+    },
+    {
+      "label": "Other non-cash items",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 15029.0
+        },
+        {
+          "period_index": 1,
+          "value": 33517.0
+        },
+        {
+          "period_index": 2,
+          "value": 22509.0
+        }
+      ]
+    },
+    {
+      "label": "Changes in working capital",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -11995.0
+        },
+        {
+          "period_index": 1,
+          "value": -13380.0
+        },
+        {
+          "period_index": 2,
+          "value": -5535.0
+        }
+      ]
+    },
+    {
+      "label": "Interest received",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 1884.0
+        },
+        {
+          "period_index": 1,
+          "value": 1072.0
+        },
+        {
+          "period_index": 2,
+          "value": 276.0
+        }
+      ]
+    },
+    {
+      "label": "Interest paid",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -612.0
+        },
+        {
+          "period_index": 1,
+          "value": -491.0
+        },
+        {
+          "period_index": 2,
+          "value": -272.0
+        }
+      ]
+    },
+    {
+      "label": "Income taxes paid",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -29636.0
+        },
+        {
+          "period_index": 1,
+          "value": -25897.0
+        },
+        {
+          "period_index": 2,
+          "value": -14515.0
+        }
+      ]
+    },
+    {
+      "label": "Net cash flows from operating activities",
+      "indent_level": 0,
+      "is_subtotal": true,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 120968.0
+        },
+        {
+          "period_index": 1,
+          "value": 108908.0
+        },
+        {
+          "period_index": 2,
+          "value": 78887.0
+        }
+      ]
+    },
+    {
+      "label": "Purchase of intangible assets",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -4145.0
+        },
+        {
+          "period_index": 1,
+          "value": -13090.0
+        },
+        {
+          "period_index": 2,
+          "value": -2607.0
+        }
+      ]
+    },
+    {
+      "label": "Purchase of property, plant and equipment",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -47164.0
+        },
+        {
+          "period_index": 1,
+          "value": -25806.0
+        },
+        {
+          "period_index": 2,
+          "value": -12146.0
+        }
+      ]
+    },
+    {
+      "label": "Cash used for acquisition of businesses",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -82163.0
+        },
+        {
+          "period_index": 1,
+          "value": null
+        },
+        {
+          "period_index": 2,
+          "value": -7075.0
+        }
+      ]
+    },
+    {
+      "label": "Proceeds from other financial assets",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": null
+        },
+        {
+          "period_index": 1,
+          "value": 33.0
+        },
+        {
+          "period_index": 2,
+          "value": null
+        }
+      ]
+    },
+    {
+      "label": "Purchase of other financial assets",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -786.0
+        },
+        {
+          "period_index": 1,
+          "value": -271.0
+        },
+        {
+          "period_index": 2,
+          "value": -169.0
+        }
+      ]
+    },
+    {
+      "label": "Purchase of marketable securities",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -19028.0
+        },
+        {
+          "period_index": 1,
+          "value": -13018.0
+        },
+        {
+          "period_index": 2,
+          "value": -9566.0
+        }
+      ]
+    },
+    {
+      "label": "Sale of marketable securities",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 24391.0
+        },
+        {
+          "period_index": 1,
+          "value": 8260.0
+        },
+        {
+          "period_index": 2,
+          "value": 6645.0
+        }
+      ]
+    },
+    {
+      "label": "Net cash flows from investing activities",
+      "indent_level": 0,
+      "is_subtotal": true,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -128895.0
+        },
+        {
+          "period_index": 1,
+          "value": -43892.0
+        },
+        {
+          "period_index": 2,
+          "value": -24918.0
+        }
+      ]
+    },
+    {
+      "label": "Purchase of treasury shares",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -20181.0
+        },
+        {
+          "period_index": 1,
+          "value": -29924.0
+        },
+        {
+          "period_index": 2,
+          "value": -24086.0
+        }
+      ]
+    },
+    {
+      "label": "Dividends paid",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -44140.0
+        },
+        {
+          "period_index": 1,
+          "value": -31767.0
+        },
+        {
+          "period_index": 2,
+          "value": -25303.0
+        }
+      ]
+    },
+    {
+      "label": "Proceeds from borrowings",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 79391.0
+        },
+        {
+          "period_index": 1,
+          "value": null
+        },
+        {
+          "period_index": 2,
+          "value": 11215.0
+        }
+      ]
+    },
+    {
+      "label": "Repayment of borrowings",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -6335.0
+        },
+        {
+          "period_index": 1,
+          "value": -1467.0
+        },
+        {
+          "period_index": 2,
+          "value": -13623.0
+        }
+      ]
+    },
+    {
+      "label": "Net cash flows from financing activities",
+      "indent_level": 0,
+      "is_subtotal": true,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 8735.0
+        },
+        {
+          "period_index": 1,
+          "value": -63158.0
+        },
+        {
+          "period_index": 2,
+          "value": -51797.0
+        }
+      ]
+    },
+    {
+      "label": "Net cash generated from activities",
+      "indent_level": 0,
+      "is_subtotal": true,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 808.0
+        },
+        {
+          "period_index": 1,
+          "value": 1858.0
+        },
+        {
+          "period_index": 2,
+          "value": 2172.0
+        }
+      ]
+    },
+    {
+      "label": "Cash and cash equivalents at the beginning of the year",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 14392.0
+        },
+        {
+          "period_index": 1,
+          "value": 12653.0
+        },
+        {
+          "period_index": 2,
+          "value": 10719.0
+        }
+      ]
+    },
+    {
+      "label": "Exchange gains/(losses) on cash and cash equivalents",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 455.0
+        },
+        {
+          "period_index": 1,
+          "value": -119.0
+        },
+        {
+          "period_index": 2,
+          "value": -238.0
+        }
+      ]
+    },
+    {
+      "label": "Cash and cash equivalents at the end of the year",
+      "indent_level": 0,
+      "is_subtotal": true,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 15655.0
+        },
+        {
+          "period_index": 1,
+          "value": 14392.0
+        },
+        {
+          "period_index": 2,
+          "value": 12653.0
+        }
+      ]
+    }
+  ],
+  "notes": "",
+  "_source": {
+    "company_slug": "novo-nordisk",
+    "fiscal_year": 2024,
+    "statement": "cash_flow_statement",
+    "pdf_path": "/Users/yuvrajvirdi/Desktop/saas-dev/take-home-fiscal-ai/data/pdfs/novo-nordisk/2024_novo-nordisk-annual-report-2024.pdf",
+    "pdf_pages": [
+      103,
+      105
+    ],
+    "matched_header_pattern": "^cash\\s+flow\\s+statements?\\b",
+    "model": "gpt-5.5",
+    "prompt_sha1": "f4e682f496ce"
+  }
+}

@@ -1,0 +1,481 @@
+{
+  "statement": "income_statement",
+  "currency": "EUR",
+  "scale": "millions",
+  "periods": [
+    {
+      "label": "2017",
+      "end_date": "2017-12-31",
+      "duration_months": 12,
+      "is_restated": false
+    },
+    {
+      "label": "2018",
+      "end_date": "2018-12-31",
+      "duration_months": 12,
+      "is_restated": false
+    },
+    {
+      "label": "2019",
+      "end_date": "2019-12-31",
+      "duration_months": 12,
+      "is_restated": false
+    }
+  ],
+  "line_items": [
+    {
+      "label": "Net system sales",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 6424.4
+        },
+        {
+          "period_index": 1,
+          "value": 8259.1
+        },
+        {
+          "period_index": 2,
+          "value": 8996.2
+        }
+      ]
+    },
+    {
+      "label": "Net service and field option sales",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 2538.3
+        },
+        {
+          "period_index": 1,
+          "value": 2684.9
+        },
+        {
+          "period_index": 2,
+          "value": 2823.8
+        }
+      ]
+    },
+    {
+      "label": "Total net sales",
+      "indent_level": 0,
+      "is_subtotal": true,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 8962.7
+        },
+        {
+          "period_index": 1,
+          "value": 10944.0
+        },
+        {
+          "period_index": 2,
+          "value": 11820.0
+        }
+      ]
+    },
+    {
+      "label": "Cost of system sales",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -3439.9
+        },
+        {
+          "period_index": 1,
+          "value": -4141.2
+        },
+        {
+          "period_index": 2,
+          "value": -4676.2
+        }
+      ]
+    },
+    {
+      "label": "Cost of service and field option sales",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -1502.6
+        },
+        {
+          "period_index": 1,
+          "value": -1773.6
+        },
+        {
+          "period_index": 2,
+          "value": -1864.0
+        }
+      ]
+    },
+    {
+      "label": "Total cost of sales",
+      "indent_level": 0,
+      "is_subtotal": true,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -4942.5
+        },
+        {
+          "period_index": 1,
+          "value": -5914.8
+        },
+        {
+          "period_index": 2,
+          "value": -6540.2
+        }
+      ]
+    },
+    {
+      "label": "Gross profit",
+      "indent_level": 0,
+      "is_subtotal": true,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 4020.2
+        },
+        {
+          "period_index": 1,
+          "value": 5029.2
+        },
+        {
+          "period_index": 2,
+          "value": 5279.8
+        }
+      ]
+    },
+    {
+      "label": "Other income",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 95.8
+        },
+        {
+          "period_index": 1,
+          "value": null
+        },
+        {
+          "period_index": 2,
+          "value": null
+        }
+      ]
+    },
+    {
+      "label": "Research and development costs",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -1259.7
+        },
+        {
+          "period_index": 1,
+          "value": -1575.9
+        },
+        {
+          "period_index": 2,
+          "value": -1968.5
+        }
+      ]
+    },
+    {
+      "label": "Selling, general and administrative costs",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -416.6
+        },
+        {
+          "period_index": 1,
+          "value": -488.0
+        },
+        {
+          "period_index": 2,
+          "value": -520.5
+        }
+      ]
+    },
+    {
+      "label": "Income from operations",
+      "indent_level": 0,
+      "is_subtotal": true,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 2439.7
+        },
+        {
+          "period_index": 1,
+          "value": 2965.3
+        },
+        {
+          "period_index": 2,
+          "value": 2790.8
+        }
+      ]
+    },
+    {
+      "label": "Interest and other, net",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -50.3
+        },
+        {
+          "period_index": 1,
+          "value": -28.3
+        },
+        {
+          "period_index": 2,
+          "value": -25.0
+        }
+      ]
+    },
+    {
+      "label": "Income before income taxes",
+      "indent_level": 0,
+      "is_subtotal": true,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 2389.4
+        },
+        {
+          "period_index": 1,
+          "value": 2937.0
+        },
+        {
+          "period_index": 2,
+          "value": 2765.8
+        }
+      ]
+    },
+    {
+      "label": "Provision for income taxes",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -306.0
+        },
+        {
+          "period_index": 1,
+          "value": -351.6
+        },
+        {
+          "period_index": 2,
+          "value": -191.7
+        }
+      ]
+    },
+    {
+      "label": "Income after income taxes",
+      "indent_level": 0,
+      "is_subtotal": true,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 2083.4
+        },
+        {
+          "period_index": 1,
+          "value": 2585.4
+        },
+        {
+          "period_index": 2,
+          "value": 2574.1
+        }
+      ]
+    },
+    {
+      "label": "Profit (loss) related to equity method investments",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -16.7
+        },
+        {
+          "period_index": 1,
+          "value": 6.2
+        },
+        {
+          "period_index": 2,
+          "value": 18.2
+        }
+      ]
+    },
+    {
+      "label": "Net income",
+      "indent_level": 0,
+      "is_subtotal": true,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 2066.7
+        },
+        {
+          "period_index": 1,
+          "value": 2591.6
+        },
+        {
+          "period_index": 2,
+          "value": 2592.3
+        }
+      ]
+    },
+    {
+      "label": "Basic net income per ordinary share",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 4.81
+        },
+        {
+          "period_index": 1,
+          "value": 6.1
+        },
+        {
+          "period_index": 2,
+          "value": 6.16
+        }
+      ]
+    },
+    {
+      "label": "Diluted net income per ordinary share",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 4.79
+        },
+        {
+          "period_index": 1,
+          "value": 6.08
+        },
+        {
+          "period_index": 2,
+          "value": 6.15
+        }
+      ]
+    },
+    {
+      "label": "Number of ordinary shares used in computing per share amounts",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": true,
+      "values": [
+        {
+          "period_index": 0,
+          "value": null
+        },
+        {
+          "period_index": 1,
+          "value": null
+        },
+        {
+          "period_index": 2,
+          "value": null
+        }
+      ]
+    },
+    {
+      "label": "Basic",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 429.8
+        },
+        {
+          "period_index": 1,
+          "value": 424.9
+        },
+        {
+          "period_index": 2,
+          "value": 420.8
+        }
+      ]
+    },
+    {
+      "label": "Diluted",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 431.6
+        },
+        {
+          "period_index": 1,
+          "value": 426.4
+        },
+        {
+          "period_index": 2,
+          "value": 421.6
+        }
+      ]
+    }
+  ],
+  "notes": "",
+  "_source": {
+    "company_slug": "asml",
+    "fiscal_year": 2019,
+    "statement": "income_statement",
+    "pdf_path": "/Users/yuvrajvirdi/Desktop/saas-dev/take-home-fiscal-ai/data/pdfs/asml/2019-integrated-report-based-on-us-gaap.pdf",
+    "pdf_pages": [
+      136,
+      137
+    ],
+    "matched_header_pattern": "consolidated\\s+statements?\\s+of\\s+operations",
+    "model": "gpt-5.5",
+    "prompt_sha1": "2a262dcd77ee"
+  }
+}

@@ -1,0 +1,723 @@
+{
+  "statement": "cash_flow_statement",
+  "currency": "EUR",
+  "scale": "millions",
+  "periods": [
+    {
+      "label": "Full year 2018",
+      "end_date": "2018-12-31",
+      "duration_months": 12,
+      "is_restated": false
+    },
+    {
+      "label": "Full year 2017",
+      "end_date": "2017-12-31",
+      "duration_months": 12,
+      "is_restated": false
+    }
+  ],
+  "line_items": [
+    {
+      "label": "Profit for the year",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 2431.0
+        },
+        {
+          "period_index": 1,
+          "value": 2210.0
+        }
+      ]
+    },
+    {
+      "label": "Losses/(gains) from discontinued operations",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 23.0
+        },
+        {
+          "period_index": 1,
+          "value": 94.0
+        }
+      ]
+    },
+    {
+      "label": "Share of (profit)/losses of associates",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -61.0
+        },
+        {
+          "period_index": 1,
+          "value": -61.0
+        }
+      ]
+    },
+    {
+      "label": "Income and expenses with no effect on cash flow:",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": true,
+      "values": [
+        {
+          "period_index": 0,
+          "value": null
+        },
+        {
+          "period_index": 1,
+          "value": null
+        }
+      ]
+    },
+    {
+      "label": "Depreciation of property, plant and equipment",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 386.0
+        },
+        {
+          "period_index": 1,
+          "value": 387.0
+        }
+      ]
+    },
+    {
+      "label": "Amortization of intangible assets other than goodwill",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 474.0
+        },
+        {
+          "period_index": 1,
+          "value": 399.0
+        }
+      ]
+    },
+    {
+      "label": "Impairment losses on non-current assets",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 66.0
+        },
+        {
+          "period_index": 1,
+          "value": 68.0
+        }
+      ]
+    },
+    {
+      "label": "Increase/(decrease) in provisions",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -83.0
+        },
+        {
+          "period_index": 1,
+          "value": -69.0
+        }
+      ]
+    },
+    {
+      "label": "Losses/(gains) on disposals of assets",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -3.0
+        },
+        {
+          "period_index": 1,
+          "value": -93.0
+        }
+      ]
+    },
+    {
+      "label": "Difference between tax paid and tax expense",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 90.0
+        },
+        {
+          "period_index": 1,
+          "value": 48.0
+        }
+      ]
+    },
+    {
+      "label": "Other non-cash adjustments",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 82.0
+        },
+        {
+          "period_index": 1,
+          "value": 37.0
+        }
+      ]
+    },
+    {
+      "label": "Net cash provided by operating activities",
+      "indent_level": 0,
+      "is_subtotal": true,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 3405.0
+        },
+        {
+          "period_index": 1,
+          "value": 3020.0
+        }
+      ]
+    },
+    {
+      "label": "Decrease/(increase) in accounts receivable",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -51.0
+        },
+        {
+          "period_index": 1,
+          "value": -257.0
+        }
+      ]
+    },
+    {
+      "label": "Decrease/(increase) in inventories and work in progress",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -287.0
+        },
+        {
+          "period_index": 1,
+          "value": -173.0
+        }
+      ]
+    },
+    {
+      "label": "(Decrease)/increase in accounts payable",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -98.0
+        },
+        {
+          "period_index": 1,
+          "value": 304.0
+        }
+      ]
+    },
+    {
+      "label": "Decrease/(increase) in other current assets and liabilities",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -97.0
+        },
+        {
+          "period_index": 1,
+          "value": 47.0
+        }
+      ]
+    },
+    {
+      "label": "Change in working capital requirement",
+      "indent_level": 0,
+      "is_subtotal": true,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -533.0
+        },
+        {
+          "period_index": 1,
+          "value": -79.0
+        }
+      ]
+    },
+    {
+      "label": "TOTAL I – CASH FLOWS FROM OPERATING ACTIVITIES",
+      "indent_level": 0,
+      "is_subtotal": true,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 2872.0
+        },
+        {
+          "period_index": 1,
+          "value": 2941.0
+        }
+      ]
+    },
+    {
+      "label": "Purchases of property, plant and equipment",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -486.0
+        },
+        {
+          "period_index": 1,
+          "value": -434.0
+        }
+      ]
+    },
+    {
+      "label": "Proceeds from disposals of property, plant and equipment",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 54.0
+        },
+        {
+          "period_index": 1,
+          "value": 61.0
+        }
+      ]
+    },
+    {
+      "label": "Purchases of intangible assets",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -338.0
+        },
+        {
+          "period_index": 1,
+          "value": -315.0
+        }
+      ]
+    },
+    {
+      "label": "Proceeds from disposals of intangible assets",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": null
+        },
+        {
+          "period_index": 1,
+          "value": null
+        }
+      ]
+    },
+    {
+      "label": "Net cash used by investment in operating assets",
+      "indent_level": 0,
+      "is_subtotal": true,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -770.0
+        },
+        {
+          "period_index": 1,
+          "value": -688.0
+        }
+      ]
+    },
+    {
+      "label": "Acquisitions & disposals of businesses, net of cash acquired & disposed",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -730.0
+        },
+        {
+          "period_index": 1,
+          "value": -416.0
+        }
+      ]
+    },
+    {
+      "label": "Other long-term investments",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -31.0
+        },
+        {
+          "period_index": 1,
+          "value": 26.0
+        }
+      ]
+    },
+    {
+      "label": "Increase in long-term pension assets",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -174.0
+        },
+        {
+          "period_index": 1,
+          "value": -160.0
+        }
+      ]
+    },
+    {
+      "label": "Sub-total",
+      "indent_level": 0,
+      "is_subtotal": true,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -935.0
+        },
+        {
+          "period_index": 1,
+          "value": -550.0
+        }
+      ]
+    },
+    {
+      "label": "TOTAL II – CASH FLOWS FROM/(USED IN) INVESTING ACTIVITIES",
+      "indent_level": 0,
+      "is_subtotal": true,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -1705.0
+        },
+        {
+          "period_index": 1,
+          "value": -1238.0
+        }
+      ]
+    },
+    {
+      "label": "Issuance of bonds",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 740.0
+        },
+        {
+          "period_index": 1,
+          "value": 740.0
+        }
+      ]
+    },
+    {
+      "label": "Repayment of bonds",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -749.0
+        },
+        {
+          "period_index": 1,
+          "value": -1025.0
+        }
+      ]
+    },
+    {
+      "label": "Sale/(purchase) of own shares",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -829.0
+        },
+        {
+          "period_index": 1,
+          "value": -171.0
+        }
+      ]
+    },
+    {
+      "label": "Increase/(decrease) in other financial debt",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 220.0
+        },
+        {
+          "period_index": 1,
+          "value": 111.0
+        }
+      ]
+    },
+    {
+      "label": "Increase/(decrease) of shares capital",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 164.0
+        },
+        {
+          "period_index": 1,
+          "value": 161.0
+        }
+      ]
+    },
+    {
+      "label": "Dividends paid by Schneider Electric SE",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -1223.0
+        },
+        {
+          "period_index": 1,
+          "value": -1133.0
+        }
+      ]
+    },
+    {
+      "label": "Dividends paid to non-controlling interests",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -80.0
+        },
+        {
+          "period_index": 1,
+          "value": -64.0
+        }
+      ]
+    },
+    {
+      "label": "Purchases of minority interests",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": null
+        },
+        {
+          "period_index": 1,
+          "value": -141.0
+        }
+      ]
+    },
+    {
+      "label": "TOTAL III – CASH FLOWS FROM/(USED IN) FINANCING ACTIVITIES",
+      "indent_level": 0,
+      "is_subtotal": true,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -1757.0
+        },
+        {
+          "period_index": 1,
+          "value": -1522.0
+        }
+      ]
+    },
+    {
+      "label": "TOTAL IV – NET FOREIGN EXCHANGE DIFFERENCE",
+      "indent_level": 0,
+      "is_subtotal": true,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 61.0
+        },
+        {
+          "period_index": 1,
+          "value": -33.0
+        }
+      ]
+    },
+    {
+      "label": "TOTAL V – EFFECT OF DISCONTINUED OPERATIONS",
+      "indent_level": 0,
+      "is_subtotal": true,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -7.0
+        },
+        {
+          "period_index": 1,
+          "value": 89.0
+        }
+      ]
+    },
+    {
+      "label": "INCREASE/(DECREASE) IN NET CASH AND CASH EQUIVALENTS: I +II +III +IV +V",
+      "indent_level": 0,
+      "is_subtotal": true,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -536.0
+        },
+        {
+          "period_index": 1,
+          "value": 237.0
+        }
+      ]
+    },
+    {
+      "label": "Net cash and cash equivalents at January 1",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 2767.0
+        },
+        {
+          "period_index": 1,
+          "value": 2530.0
+        }
+      ]
+    },
+    {
+      "label": "Increase/(decrease) in cash and cash equivalents",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -536.0
+        },
+        {
+          "period_index": 1,
+          "value": 237.0
+        }
+      ]
+    },
+    {
+      "label": "NET CASH AND CASH EQUIVALENTS AT DECEMBER 31",
+      "indent_level": 0,
+      "is_subtotal": true,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 2231.0
+        },
+        {
+          "period_index": 1,
+          "value": 2767.0
+        }
+      ]
+    }
+  ],
+  "notes": "",
+  "_source": {
+    "company_slug": "schneider-electric",
+    "fiscal_year": 2018,
+    "statement": "cash_flow_statement",
+    "pdf_path": "/Users/yuvrajvirdi/Desktop/saas-dev/take-home-fiscal-ai/data/pdfs/schneider-electric/2018-annual-report.pdf",
+    "pdf_pages": [
+      280,
+      282
+    ],
+    "matched_header_pattern": "consolidated\\s+statements?\\s+of\\s+cash\\s+flows?",
+    "model": "gpt-5.5",
+    "prompt_sha1": "22c018c5c608"
+  }
+}

@@ -1,0 +1,435 @@
+{
+  "statement": "income_statement",
+  "currency": "EUR",
+  "scale": "millions",
+  "periods": [
+    {
+      "label": "Full year 2017",
+      "end_date": "2017-12-31",
+      "duration_months": 12,
+      "is_restated": false
+    },
+    {
+      "label": "Full year 2016*",
+      "end_date": "2016-12-31",
+      "duration_months": 12,
+      "is_restated": false
+    }
+  ],
+  "line_items": [
+    {
+      "label": "Revenue",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 24743.0
+        },
+        {
+          "period_index": 1,
+          "value": 24459.0
+        }
+      ]
+    },
+    {
+      "label": "Cost of sales",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -15245.0
+        },
+        {
+          "period_index": 1,
+          "value": -15101.0
+        }
+      ]
+    },
+    {
+      "label": "Gross profi t",
+      "indent_level": 0,
+      "is_subtotal": true,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 9498.0
+        },
+        {
+          "period_index": 1,
+          "value": 9358.0
+        }
+      ]
+    },
+    {
+      "label": "Research and development",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -501.0
+        },
+        {
+          "period_index": 1,
+          "value": -527.0
+        }
+      ]
+    },
+    {
+      "label": "Selling, general and administrative expenses",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -5346.0
+        },
+        {
+          "period_index": 1,
+          "value": -5333.0
+        }
+      ]
+    },
+    {
+      "label": "EBITA adjusted**",
+      "indent_level": 0,
+      "is_subtotal": true,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 3651.0
+        },
+        {
+          "period_index": 1,
+          "value": 3498.0
+        }
+      ]
+    },
+    {
+      "label": "Other operating income and expenses",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -15.0
+        },
+        {
+          "period_index": 1,
+          "value": -63.0
+        }
+      ]
+    },
+    {
+      "label": "Restructuring costs",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -286.0
+        },
+        {
+          "period_index": 1,
+          "value": -309.0
+        }
+      ]
+    },
+    {
+      "label": "EBITA***",
+      "indent_level": 0,
+      "is_subtotal": true,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 3350.0
+        },
+        {
+          "period_index": 1,
+          "value": 3126.0
+        }
+      ]
+    },
+    {
+      "label": "Amortization and impairment of purchase accounting intangibles",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -140.0
+        },
+        {
+          "period_index": 1,
+          "value": -151.0
+        }
+      ]
+    },
+    {
+      "label": "Operating income",
+      "indent_level": 0,
+      "is_subtotal": true,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 3210.0
+        },
+        {
+          "period_index": 1,
+          "value": 2975.0
+        }
+      ]
+    },
+    {
+      "label": "Interest income",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 51.0
+        },
+        {
+          "period_index": 1,
+          "value": 41.0
+        }
+      ]
+    },
+    {
+      "label": "Interest expense",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -270.0
+        },
+        {
+          "period_index": 1,
+          "value": -313.0
+        }
+      ]
+    },
+    {
+      "label": "Finance costs, net",
+      "indent_level": 0,
+      "is_subtotal": true,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -219.0
+        },
+        {
+          "period_index": 1,
+          "value": -272.0
+        }
+      ]
+    },
+    {
+      "label": "Other fi nancial income and expense",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -148.0
+        },
+        {
+          "period_index": 1,
+          "value": -190.0
+        }
+      ]
+    },
+    {
+      "label": "Net fi nancial income/(loss)",
+      "indent_level": 0,
+      "is_subtotal": true,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -367.0
+        },
+        {
+          "period_index": 1,
+          "value": -462.0
+        }
+      ]
+    },
+    {
+      "label": "Profi t from continuing operations before income tax",
+      "indent_level": 0,
+      "is_subtotal": true,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 2843.0
+        },
+        {
+          "period_index": 1,
+          "value": 2513.0
+        }
+      ]
+    },
+    {
+      "label": "Income tax expense",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -600.0
+        },
+        {
+          "period_index": 1,
+          "value": -719.0
+        }
+      ]
+    },
+    {
+      "label": "Income of discontinued operations, net of income tax",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -94.0
+        },
+        {
+          "period_index": 1,
+          "value": -17.0
+        }
+      ]
+    },
+    {
+      "label": "Share of profi t/(loss) of associates",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 61.0
+        },
+        {
+          "period_index": 1,
+          "value": 34.0
+        }
+      ]
+    },
+    {
+      "label": "PROFIT FOR THE PERIOD",
+      "indent_level": 0,
+      "is_subtotal": true,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 2210.0
+        },
+        {
+          "period_index": 1,
+          "value": 1811.0
+        }
+      ]
+    },
+    {
+      "label": "E attributable to owners of the parent",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 2150.0
+        },
+        {
+          "period_index": 1,
+          "value": 1750.0
+        }
+      ]
+    },
+    {
+      "label": "E attributable to non-controlling interests",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 60.0
+        },
+        {
+          "period_index": 1,
+          "value": 61.0
+        }
+      ]
+    },
+    {
+      "label": "Basic earnings (attributable to owners of the parent) per share (in euros per share)",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 3.85
+        },
+        {
+          "period_index": 1,
+          "value": 3.12
+        }
+      ]
+    },
+    {
+      "label": "Diluted earnings (attributable to owners of the parent) per share (in euros per share)",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 3.81
+        },
+        {
+          "period_index": 1,
+          "value": 3.09
+        }
+      ]
+    }
+  ],
+  "notes": "2016 fi gures were restated for discontinued operations disclosed in note 1. Header states '(in millions of euros except for earnings per share)', so earnings per share line items are in euros per share, not millions.",
+  "_source": {
+    "company_slug": "schneider-electric",
+    "fiscal_year": 2017,
+    "statement": "income_statement",
+    "pdf_path": "/Users/yuvrajvirdi/Desktop/saas-dev/take-home-fiscal-ai/data/pdfs/schneider-electric/2017-annual-report_tcm564-52630.pdf",
+    "pdf_pages": [
+      228,
+      230
+    ],
+    "matched_header_pattern": "consolidated\\s+statements?\\s+of\\s+income(?!\\s+and)",
+    "model": "gpt-5.5",
+    "prompt_sha1": "7c2672cfacd7"
+  }
+}

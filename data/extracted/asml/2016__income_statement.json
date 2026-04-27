@@ -1,0 +1,371 @@
+{
+  "statement": "income_statement",
+  "currency": "EUR",
+  "scale": "thousands",
+  "periods": [
+    {
+      "label": "2015",
+      "end_date": "2015-12-31",
+      "duration_months": 12,
+      "is_restated": false
+    },
+    {
+      "label": "2016",
+      "end_date": "2016-12-31",
+      "duration_months": 12,
+      "is_restated": false
+    }
+  ],
+  "line_items": [
+    {
+      "label": "Net system sales",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 4237183.0
+        },
+        {
+          "period_index": 1,
+          "value": 4571118.0
+        }
+      ]
+    },
+    {
+      "label": "Net service and field option sales",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 2050192.0
+        },
+        {
+          "period_index": 1,
+          "value": 2223634.0
+        }
+      ]
+    },
+    {
+      "label": "Total net sales",
+      "indent_level": 0,
+      "is_subtotal": true,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 6287375.0
+        },
+        {
+          "period_index": 1,
+          "value": 6794752.0
+        }
+      ]
+    },
+    {
+      "label": "Cost of system sales",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -2275676.0
+        },
+        {
+          "period_index": 1,
+          "value": -2535796.0
+        }
+      ]
+    },
+    {
+      "label": "Cost of service and field option sales",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -1178666.0
+        },
+        {
+          "period_index": 1,
+          "value": -1361112.0
+        }
+      ]
+    },
+    {
+      "label": "Total cost of sales",
+      "indent_level": 0,
+      "is_subtotal": true,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -3454342.0
+        },
+        {
+          "period_index": 1,
+          "value": -3896908.0
+        }
+      ]
+    },
+    {
+      "label": "Gross profit",
+      "indent_level": 0,
+      "is_subtotal": true,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 2833033.0
+        },
+        {
+          "period_index": 1,
+          "value": 2897844.0
+        }
+      ]
+    },
+    {
+      "label": "Other income",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 83200.0
+        },
+        {
+          "period_index": 1,
+          "value": 93777.0
+        }
+      ]
+    },
+    {
+      "label": "Research and development costs",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -710161.0
+        },
+        {
+          "period_index": 1,
+          "value": -718793.0
+        }
+      ]
+    },
+    {
+      "label": "Selling, general and administrative costs",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -345325.0
+        },
+        {
+          "period_index": 1,
+          "value": -374580.0
+        }
+      ]
+    },
+    {
+      "label": "Operating income",
+      "indent_level": 0,
+      "is_subtotal": true,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 1860747.0
+        },
+        {
+          "period_index": 1,
+          "value": 1898248.0
+        }
+      ]
+    },
+    {
+      "label": "Finance income",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 10909.0
+        },
+        {
+          "period_index": 1,
+          "value": 71688.0
+        }
+      ]
+    },
+    {
+      "label": "Finance costs",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -15580.0
+        },
+        {
+          "period_index": 1,
+          "value": -25072.0
+        }
+      ]
+    },
+    {
+      "label": "Income before income taxes",
+      "indent_level": 0,
+      "is_subtotal": true,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 1856076.0
+        },
+        {
+          "period_index": 1,
+          "value": 1944864.0
+        }
+      ]
+    },
+    {
+      "label": "Income tax expense",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -236587.0
+        },
+        {
+          "period_index": 1,
+          "value": -387922.0
+        }
+      ]
+    },
+    {
+      "label": "Net income",
+      "indent_level": 0,
+      "is_subtotal": true,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 1619489.0
+        },
+        {
+          "period_index": 1,
+          "value": 1556942.0
+        }
+      ]
+    },
+    {
+      "label": "Basic net income per ordinary share",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 3.76
+        },
+        {
+          "period_index": 1,
+          "value": 3.66
+        }
+      ]
+    },
+    {
+      "label": "Diluted net income per ordinary share1",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 3.74
+        },
+        {
+          "period_index": 1,
+          "value": 3.64
+        }
+      ]
+    },
+    {
+      "label": "Number of ordinary shares used in computing per share amounts (in thousands)",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": true,
+      "values": [
+        {
+          "period_index": 0,
+          "value": null
+        },
+        {
+          "period_index": 1,
+          "value": null
+        }
+      ]
+    },
+    {
+      "label": "Basic",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 430639.0
+        },
+        {
+          "period_index": 1,
+          "value": 425598.0
+        }
+      ]
+    },
+    {
+      "label": "Diluted1",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 432644.0
+        },
+        {
+          "period_index": 1,
+          "value": 427684.0
+        }
+      ]
+    }
+  ],
+  "notes": "Table header states \"(in thousands, except per share data)\"; the section \"Number of ordinary shares used in computing per share amounts (in thousands)\" is also in thousands.",
+  "_source": {
+    "company_slug": "asml",
+    "fiscal_year": 2016,
+    "statement": "income_statement",
+    "pdf_path": "/Users/yuvrajvirdi/Desktop/saas-dev/take-home-fiscal-ai/data/pdfs/asml/2016_asml-annual-report-statutory-2016.pdf",
+    "pdf_pages": [
+      62,
+      63
+    ],
+    "matched_header_pattern": "consolidated\\s+statements?\\s+of\\s+profit\\s+or\\s+loss",
+    "model": "gpt-5.5",
+    "prompt_sha1": "d1aaaa930b65"
+  }
+}

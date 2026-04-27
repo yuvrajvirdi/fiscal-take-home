@@ -1,0 +1,595 @@
+{
+  "statement": "balance_sheet",
+  "currency": "EUR",
+  "scale": "thousands",
+  "periods": [
+    {
+      "label": "As of December 31 2014",
+      "end_date": "2014-12-31",
+      "duration_months": 0,
+      "is_restated": false
+    },
+    {
+      "label": "As of December 31 2015",
+      "end_date": "2015-12-31",
+      "duration_months": 0,
+      "is_restated": false
+    }
+  ],
+  "line_items": [
+    {
+      "label": "Assets",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": true,
+      "values": [
+        {
+          "period_index": 0,
+          "value": null
+        },
+        {
+          "period_index": 1,
+          "value": null
+        }
+      ]
+    },
+    {
+      "label": "Property, plant and equipment",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 1447523.0
+        },
+        {
+          "period_index": 1,
+          "value": 1620678.0
+        }
+      ]
+    },
+    {
+      "label": "Goodwill",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 2378421.0
+        },
+        {
+          "period_index": 1,
+          "value": 2647809.0
+        }
+      ]
+    },
+    {
+      "label": "Other intangible assets",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 1670098.0
+        },
+        {
+          "period_index": 1,
+          "value": 2018514.0
+        }
+      ]
+    },
+    {
+      "label": "Deferred tax assets",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 142746.0
+        },
+        {
+          "period_index": 1,
+          "value": 139622.0
+        }
+      ]
+    },
+    {
+      "label": "Finance receivables",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 55261.0
+        },
+        {
+          "period_index": 1,
+          "value": 124036.0
+        }
+      ]
+    },
+    {
+      "label": "Derivative financial instruments",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 115546.0
+        },
+        {
+          "period_index": 1,
+          "value": 81777.0
+        }
+      ]
+    },
+    {
+      "label": "Other assets",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 329274.0
+        },
+        {
+          "period_index": 1,
+          "value": 369105.0
+        }
+      ]
+    },
+    {
+      "label": "Total non-current assets",
+      "indent_level": 0,
+      "is_subtotal": true,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 6138869.0
+        },
+        {
+          "period_index": 1,
+          "value": 7001541.0
+        }
+      ]
+    },
+    {
+      "label": "Inventories",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 2549837.0
+        },
+        {
+          "period_index": 1,
+          "value": 2573730.0
+        }
+      ]
+    },
+    {
+      "label": "Current tax assets",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 43876.0
+        },
+        {
+          "period_index": 1,
+          "value": 19080.0
+        }
+      ]
+    },
+    {
+      "label": "Derivative financial instruments",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 38257.0
+        },
+        {
+          "period_index": 1,
+          "value": 52026.0
+        }
+      ]
+    },
+    {
+      "label": "Finance receivables",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 196087.0
+        },
+        {
+          "period_index": 1,
+          "value": 280523.0
+        }
+      ]
+    },
+    {
+      "label": "Accounts receivable",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 1052504.0
+        },
+        {
+          "period_index": 1,
+          "value": 803696.0
+        }
+      ]
+    },
+    {
+      "label": "Other assets",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 293630.0
+        },
+        {
+          "period_index": 1,
+          "value": 375467.0
+        }
+      ]
+    },
+    {
+      "label": "Short-term investments",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 334864.0
+        },
+        {
+          "period_index": 1,
+          "value": 950000.0
+        }
+      ]
+    },
+    {
+      "label": "Cash and cash equivalents",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 2419487.0
+        },
+        {
+          "period_index": 1,
+          "value": 2458717.0
+        }
+      ]
+    },
+    {
+      "label": "Total current assets",
+      "indent_level": 0,
+      "is_subtotal": true,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 6928542.0
+        },
+        {
+          "period_index": 1,
+          "value": 7513239.0
+        }
+      ]
+    },
+    {
+      "label": "Total assets",
+      "indent_level": 0,
+      "is_subtotal": true,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 13067411.0
+        },
+        {
+          "period_index": 1,
+          "value": 14514780.0
+        }
+      ]
+    },
+    {
+      "label": "Equity and liabilities",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": true,
+      "values": [
+        {
+          "period_index": 0,
+          "value": null
+        },
+        {
+          "period_index": 1,
+          "value": null
+        }
+      ]
+    },
+    {
+      "label": "Equity",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 8365930.0
+        },
+        {
+          "period_index": 1,
+          "value": 9491151.0
+        }
+      ]
+    },
+    {
+      "label": "Long-term debt",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 1149876.0
+        },
+        {
+          "period_index": 1,
+          "value": 1125474.0
+        }
+      ]
+    },
+    {
+      "label": "Derivative financial instruments",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 2808.0
+        },
+        {
+          "period_index": 1,
+          "value": 1878.0
+        }
+      ]
+    },
+    {
+      "label": "Deferred and other tax liabilities",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 249369.0
+        },
+        {
+          "period_index": 1,
+          "value": 376548.0
+        }
+      ]
+    },
+    {
+      "label": "Provisions",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 3638.0
+        },
+        {
+          "period_index": 1,
+          "value": 2445.0
+        }
+      ]
+    },
+    {
+      "label": "Accrued and other liabilities",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 408847.0
+        },
+        {
+          "period_index": 1,
+          "value": 412491.0
+        }
+      ]
+    },
+    {
+      "label": "Total non-current liabilities",
+      "indent_level": 0,
+      "is_subtotal": true,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 1814538.0
+        },
+        {
+          "period_index": 1,
+          "value": 1918836.0
+        }
+      ]
+    },
+    {
+      "label": "Provisions",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 2354.0
+        },
+        {
+          "period_index": 1,
+          "value": 2441.0
+        }
+      ]
+    },
+    {
+      "label": "Derivative financial instruments",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 64947.0
+        },
+        {
+          "period_index": 1,
+          "value": 18982.0
+        }
+      ]
+    },
+    {
+      "label": "Current portion of long-term debt",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 4261.0
+        },
+        {
+          "period_index": 1,
+          "value": 4211.0
+        }
+      ]
+    },
+    {
+      "label": "Current tax liabilities",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 36293.0
+        },
+        {
+          "period_index": 1,
+          "value": 3654.0
+        }
+      ]
+    },
+    {
+      "label": "Accrued and other liabilities",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 2282852.0
+        },
+        {
+          "period_index": 1,
+          "value": 2656611.0
+        }
+      ]
+    },
+    {
+      "label": "Accounts payable",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 496236.0
+        },
+        {
+          "period_index": 1,
+          "value": 418894.0
+        }
+      ]
+    },
+    {
+      "label": "Total current liabilities",
+      "indent_level": 0,
+      "is_subtotal": true,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 2886943.0
+        },
+        {
+          "period_index": 1,
+          "value": 3104793.0
+        }
+      ]
+    },
+    {
+      "label": "Total equity and liabilities",
+      "indent_level": 0,
+      "is_subtotal": true,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 13067411.0
+        },
+        {
+          "period_index": 1,
+          "value": 14514780.0
+        }
+      ]
+    }
+  ],
+  "notes": "",
+  "_source": {
+    "company_slug": "asml",
+    "fiscal_year": 2015,
+    "statement": "balance_sheet",
+    "pdf_path": "/Users/yuvrajvirdi/Desktop/saas-dev/take-home-fiscal-ai/data/pdfs/asml/2015_asml-annual-report-statutory-2015.pdf",
+    "pdf_pages": [
+      62,
+      63
+    ],
+    "matched_header_pattern": "consolidated\\s+statements?\\s+of\\s+financial\\s+position",
+    "model": "gpt-5.5",
+    "prompt_sha1": "a1f612b802ff"
+  }
+}

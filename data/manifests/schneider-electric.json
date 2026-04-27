@@ -1,0 +1,121 @@
+{
+  "company": {
+    "slug": "schneider-electric",
+    "name": "Schneider Electric SE",
+    "ticker": "SU",
+    "exchange": "Euronext Paris",
+    "country": "France",
+    "currency": "EUR",
+    "fiscal_year_end": "12-31",
+    "ir_url": "https://www.se.com/ww/en/about-us/investor-relations/regulatory-information/annual-reports/"
+  },
+  "pdfs": [
+    {
+      "company_slug": "schneider-electric",
+      "url": "https://www.se.com/ww/en/assets/564/document/510443/2024-universal-registration-document.pdf",
+      "source_page": "(curated)",
+      "title": "",
+      "filename": "2024-universal-registration-document.pdf",
+      "doc_type": "annual_report",
+      "fiscal_year": 2024,
+      "bytes": 14629314,
+      "sha1": "dcdf68d19c2ceb1291ff4f5efa5e035a819f89ad",
+      "local_path": "pdfs/schneider-electric/2024-universal-registration-document.pdf",
+      "classification_reason": "matched /\\b(universal[-_\\s]*registration[-_\\s]*document|registration[-_\\s]*document)\\b/"
+    },
+    {
+      "company_slug": "schneider-electric",
+      "url": "https://www.se.com/ww/en/assets/564/document/462018/2023-universal-registration-document.pdf",
+      "source_page": "(curated)",
+      "title": "",
+      "filename": "2023-universal-registration-document.pdf",
+      "doc_type": "annual_report",
+      "fiscal_year": 2023,
+      "bytes": 15607488,
+      "sha1": "cf3f77b5124d549d6a8edef2f5b5642836582a84",
+      "local_path": "pdfs/schneider-electric/2023-universal-registration-document.pdf",
+      "classification_reason": "matched /\\b(universal[-_\\s]*registration[-_\\s]*document|registration[-_\\s]*document)\\b/"
+    },
+    {
+      "company_slug": "schneider-electric",
+      "url": "https://www.se.com/ww/en/assets/564/document/394612/2022-universal-registration-document.pdf",
+      "source_page": "(curated)",
+      "title": "",
+      "filename": "2022-universal-registration-document.pdf",
+      "doc_type": "annual_report",
+      "fiscal_year": 2022,
+      "bytes": 11901616,
+      "sha1": "e196ab83745ca347a33fb89f88b25be253ccd780",
+      "local_path": "pdfs/schneider-electric/2022-universal-registration-document.pdf",
+      "classification_reason": "matched /\\b(universal[-_\\s]*registration[-_\\s]*document|registration[-_\\s]*document)\\b/"
+    },
+    {
+      "company_slug": "schneider-electric",
+      "url": "https://www.se.com/ww/en/assets/564/document/319364/2021-universal-registration-document.pdf",
+      "source_page": "(curated)",
+      "title": "",
+      "filename": "2021-universal-registration-document.pdf",
+      "doc_type": "annual_report",
+      "fiscal_year": 2021,
+      "bytes": 10982356,
+      "sha1": "1818e6499092e33b2b4f8a14e1d3df4a79df79aa",
+      "local_path": "pdfs/schneider-electric/2021-universal-registration-document.pdf",
+      "classification_reason": "matched /\\b(universal[-_\\s]*registration[-_\\s]*document|registration[-_\\s]*document)\\b/"
+    },
+    {
+      "company_slug": "schneider-electric",
+      "url": "https://www.se.com/ww/en/assets/564/document/197067/2020-universal-registration-document.pdf",
+      "source_page": "(curated)",
+      "title": "",
+      "filename": "2020-universal-registration-document.pdf",
+      "doc_type": "annual_report",
+      "fiscal_year": 2020,
+      "bytes": 7246490,
+      "sha1": "b4899d587954b996948f810fc3dc90b8d0b426be",
+      "local_path": "pdfs/schneider-electric/2020-universal-registration-document.pdf",
+      "classification_reason": "matched /\\b(universal[-_\\s]*registration[-_\\s]*document|registration[-_\\s]*document)\\b/"
+    },
+    {
+      "company_slug": "schneider-electric",
+      "url": "https://www.se.com/ww/en/assets/564/document/124836/annual-report-2019-en.pdf",
+      "source_page": "(curated)",
+      "title": "",
+      "filename": "annual-report-2019-en.pdf",
+      "doc_type": "annual_report",
+      "fiscal_year": 2019,
+      "bytes": 8873795,
+      "sha1": "16ea9f4b68e26b06a0a424de4f5cec8ae229a42e",
+      "local_path": "pdfs/schneider-electric/2019_annual-report-2019-en.pdf",
+      "classification_reason": "matched /\\b(annual[-_\\s]*report|nn[-_\\s]*ar\\d{2}|us[-_\\s]*gaap|ifrs)\\b/"
+    },
+    {
+      "company_slug": "schneider-electric",
+      "url": "https://www.se.com/ww/en/assets/564/document/69032/2018-annual-report.pdf",
+      "source_page": "(curated)",
+      "title": "",
+      "filename": "2018-annual-report.pdf",
+      "doc_type": "annual_report",
+      "fiscal_year": 2018,
+      "bytes": 5825880,
+      "sha1": "b724b77539458c50de5ef4c84451b86ab1270326",
+      "local_path": "pdfs/schneider-electric/2018-annual-report.pdf",
+      "classification_reason": "matched /\\b(annual[-_\\s]*report|nn[-_\\s]*ar\\d{2}|us[-_\\s]*gaap|ifrs)\\b/"
+    },
+    {
+      "company_slug": "schneider-electric",
+      "url": "https://www.se.com/ww/en/Images/2017-annual-report_tcm564-52630.pdf",
+      "source_page": "(curated)",
+      "title": "",
+      "filename": "2017-annual-report_tcm564-52630.pdf",
+      "doc_type": "annual_report",
+      "fiscal_year": 2017,
+      "bytes": 8326972,
+      "sha1": "906145187105341489d287db182076ded1667883",
+      "local_path": "pdfs/schneider-electric/2017-annual-report_tcm564-52630.pdf",
+      "classification_reason": "matched /\\b(annual[-_\\s]*report|nn[-_\\s]*ar\\d{2}|us[-_\\s]*gaap|ifrs)\\b/"
+    }
+  ],
+  "summary_by_doc_type": {
+    "annual_report": 8
+  }
+}

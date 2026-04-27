@@ -1,0 +1,1001 @@
+{
+  "statement": "cash_flow_statement",
+  "currency": "EUR",
+  "scale": "millions",
+  "periods": [
+    {
+      "label": "2015",
+      "end_date": "2015-12-31",
+      "duration_months": 12,
+      "is_restated": false
+    },
+    {
+      "label": "2016",
+      "end_date": "2016-12-31",
+      "duration_months": 12,
+      "is_restated": false
+    },
+    {
+      "label": "2017",
+      "end_date": "2017-12-31",
+      "duration_months": 12,
+      "is_restated": false
+    }
+  ],
+  "line_items": [
+    {
+      "label": "Cash Flows from Operating Activities",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": true,
+      "values": [
+        {
+          "period_index": 0,
+          "value": null
+        },
+        {
+          "period_index": 1,
+          "value": null
+        },
+        {
+          "period_index": 2,
+          "value": null
+        }
+      ]
+    },
+    {
+      "label": "Net income",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 1387.2
+        },
+        {
+          "period_index": 1,
+          "value": 1471.9
+        },
+        {
+          "period_index": 2,
+          "value": 2118.5
+        }
+      ]
+    },
+    {
+      "label": "Adjustments to reconcile net income to net cash flows from operating activities:",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": true,
+      "values": [
+        {
+          "period_index": 0,
+          "value": null
+        },
+        {
+          "period_index": 1,
+          "value": null
+        },
+        {
+          "period_index": 2,
+          "value": null
+        }
+      ]
+    },
+    {
+      "label": "Depreciation and amortization",
+      "indent_level": 2,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 296.9
+        },
+        {
+          "period_index": 1,
+          "value": 356.9
+        },
+        {
+          "period_index": 2,
+          "value": 417.5
+        }
+      ]
+    },
+    {
+      "label": "Impairment",
+      "indent_level": 2,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 2.3
+        },
+        {
+          "period_index": 1,
+          "value": 3.5
+        },
+        {
+          "period_index": 2,
+          "value": 9.0
+        }
+      ]
+    },
+    {
+      "label": "Loss on disposal of property, plant and equipment",
+      "indent_level": 2,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 1.6
+        },
+        {
+          "period_index": 1,
+          "value": 5.2
+        },
+        {
+          "period_index": 2,
+          "value": 2.8
+        }
+      ]
+    },
+    {
+      "label": "Share-based payments",
+      "indent_level": 2,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 59.0
+        },
+        {
+          "period_index": 1,
+          "value": 47.7
+        },
+        {
+          "period_index": 2,
+          "value": 53.1
+        }
+      ]
+    },
+    {
+      "label": "Allowance for doubtful receivables",
+      "indent_level": 2,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 3.9
+        },
+        {
+          "period_index": 1,
+          "value": 3.2
+        },
+        {
+          "period_index": 2,
+          "value": 7.8
+        }
+      ]
+    },
+    {
+      "label": "Allowance for obsolete inventory",
+      "indent_level": 2,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 211.8
+        },
+        {
+          "period_index": 1,
+          "value": 73.0
+        },
+        {
+          "period_index": 2,
+          "value": 120.1
+        }
+      ]
+    },
+    {
+      "label": "Deferred income taxes",
+      "indent_level": 2,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 45.3
+        },
+        {
+          "period_index": 1,
+          "value": -0.6
+        },
+        {
+          "period_index": 2,
+          "value": -7.6
+        }
+      ]
+    },
+    {
+      "label": "Equity method investments, net of income taxes",
+      "indent_level": 2,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": null
+        },
+        {
+          "period_index": 1,
+          "value": null
+        },
+        {
+          "period_index": 2,
+          "value": 16.7
+        }
+      ]
+    },
+    {
+      "label": "Changes in assets and liabilities:",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": true,
+      "values": [
+        {
+          "period_index": 0,
+          "value": null
+        },
+        {
+          "period_index": 1,
+          "value": null
+        },
+        {
+          "period_index": 2,
+          "value": null
+        }
+      ]
+    },
+    {
+      "label": "Accounts receivable",
+      "indent_level": 2,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 243.2
+        },
+        {
+          "period_index": 1,
+          "value": 187.4
+        },
+        {
+          "period_index": 2,
+          "value": -1142.4
+        }
+      ]
+    },
+    {
+      "label": "Finance receivables",
+      "indent_level": 2,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -145.3
+        },
+        {
+          "period_index": 1,
+          "value": -156.1
+        },
+        {
+          "period_index": 2,
+          "value": 224.8
+        }
+      ]
+    },
+    {
+      "label": "Inventories",
+      "indent_level": 2,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -87.8
+        },
+        {
+          "period_index": 1,
+          "value": -43.7
+        },
+        {
+          "period_index": 2,
+          "value": -237.8
+        }
+      ]
+    },
+    {
+      "label": "Other assets",
+      "indent_level": 2,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -146.3
+        },
+        {
+          "period_index": 1,
+          "value": -152.9
+        },
+        {
+          "period_index": 2,
+          "value": -389.8
+        }
+      ]
+    },
+    {
+      "label": "Accrued and other liabilities",
+      "indent_level": 2,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 235.4
+        },
+        {
+          "period_index": 1,
+          "value": -273.9
+        },
+        {
+          "period_index": 2,
+          "value": 491.2
+        }
+      ]
+    },
+    {
+      "label": "Accounts payable",
+      "indent_level": 2,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -77.1
+        },
+        {
+          "period_index": 1,
+          "value": 50.9
+        },
+        {
+          "period_index": 2,
+          "value": 266.5
+        }
+      ]
+    },
+    {
+      "label": "Current tax assets and liabilities",
+      "indent_level": 2,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -4.6
+        },
+        {
+          "period_index": 1,
+          "value": 93.4
+        },
+        {
+          "period_index": 2,
+          "value": -151.8
+        }
+      ]
+    },
+    {
+      "label": "Net cash provided by operating activities",
+      "indent_level": 1,
+      "is_subtotal": true,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 2025.5
+        },
+        {
+          "period_index": 1,
+          "value": 1665.9
+        },
+        {
+          "period_index": 2,
+          "value": 1798.6
+        }
+      ]
+    },
+    {
+      "label": "Cash Flows from Investing Activities",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": true,
+      "values": [
+        {
+          "period_index": 0,
+          "value": null
+        },
+        {
+          "period_index": 1,
+          "value": null
+        },
+        {
+          "period_index": 2,
+          "value": null
+        }
+      ]
+    },
+    {
+      "label": "Purchase of property, plant and equipment",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -371.8
+        },
+        {
+          "period_index": 1,
+          "value": -316.3
+        },
+        {
+          "period_index": 2,
+          "value": -338.9
+        }
+      ]
+    },
+    {
+      "label": "Purchase of intangible assets",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -1.1
+        },
+        {
+          "period_index": 1,
+          "value": -8.4
+        },
+        {
+          "period_index": 2,
+          "value": -19.1
+        }
+      ]
+    },
+    {
+      "label": "Purchase of short-term investments",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -950.0
+        },
+        {
+          "period_index": 1,
+          "value": -2520.0
+        },
+        {
+          "period_index": 2,
+          "value": -1129.3
+        }
+      ]
+    },
+    {
+      "label": "Maturity of short-term investments",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 334.9
+        },
+        {
+          "period_index": 1,
+          "value": 2320.0
+        },
+        {
+          "period_index": 2,
+          "value": 1250.0
+        }
+      ]
+    },
+    {
+      "label": "Cash from (used for) derivative financial instruments",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -171.9
+        },
+        {
+          "period_index": 1,
+          "value": -15.0
+        },
+        {
+          "period_index": 2,
+          "value": 27.0
+        }
+      ]
+    },
+    {
+      "label": "Loans issued and other investments",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": null
+        },
+        {
+          "period_index": 1,
+          "value": -7.4
+        },
+        {
+          "period_index": 2,
+          "value": -0.6
+        }
+      ]
+    },
+    {
+      "label": "Repayment on loans",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": null
+        },
+        {
+          "period_index": 1,
+          "value": null
+        },
+        {
+          "period_index": 2,
+          "value": 1.6
+        }
+      ]
+    },
+    {
+      "label": "Acquisition of equity method investments",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": null
+        },
+        {
+          "period_index": 1,
+          "value": null
+        },
+        {
+          "period_index": 2,
+          "value": -1019.7
+        }
+      ]
+    },
+    {
+      "label": "Dividend income from equity method investments",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": null
+        },
+        {
+          "period_index": 1,
+          "value": null
+        },
+        {
+          "period_index": 2,
+          "value": 19.7
+        }
+      ]
+    },
+    {
+      "label": "Acquisition of subsidiaries (net of cash acquired)",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": null
+        },
+        {
+          "period_index": 1,
+          "value": -2641.3
+        },
+        {
+          "period_index": 2,
+          "value": null
+        }
+      ]
+    },
+    {
+      "label": "Net cash used in investing activities",
+      "indent_level": 1,
+      "is_subtotal": true,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -1159.9
+        },
+        {
+          "period_index": 1,
+          "value": -3188.4
+        },
+        {
+          "period_index": 2,
+          "value": -1209.3
+        }
+      ]
+    },
+    {
+      "label": "Cash Flows from Financing Activities",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": true,
+      "values": [
+        {
+          "period_index": 0,
+          "value": null
+        },
+        {
+          "period_index": 1,
+          "value": null
+        },
+        {
+          "period_index": 2,
+          "value": null
+        }
+      ]
+    },
+    {
+      "label": "Dividend paid",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -302.3
+        },
+        {
+          "period_index": 1,
+          "value": -445.9
+        },
+        {
+          "period_index": 2,
+          "value": -516.7
+        }
+      ]
+    },
+    {
+      "label": "Purchase of treasury shares",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -564.9
+        },
+        {
+          "period_index": 1,
+          "value": -400.0
+        },
+        {
+          "period_index": 2,
+          "value": -500.0
+        }
+      ]
+    },
+    {
+      "label": "Net proceeds from issuance of shares",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 33.2
+        },
+        {
+          "period_index": 1,
+          "value": 582.7
+        },
+        {
+          "period_index": 2,
+          "value": 50.6
+        }
+      ]
+    },
+    {
+      "label": "Net proceeds from issuance of notes",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": null
+        },
+        {
+          "period_index": 1,
+          "value": 2230.6
+        },
+        {
+          "period_index": 2,
+          "value": null
+        }
+      ]
+    },
+    {
+      "label": "Repayment of debt",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -3.6
+        },
+        {
+          "period_index": 1,
+          "value": -4.7
+        },
+        {
+          "period_index": 2,
+          "value": -243.0
+        }
+      ]
+    },
+    {
+      "label": "Tax benefit (deficit) from share-based payments",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 3.7
+        },
+        {
+          "period_index": 1,
+          "value": 0.9
+        },
+        {
+          "period_index": 2,
+          "value": null
+        }
+      ]
+    },
+    {
+      "label": "Net cash from (used in) financing activities",
+      "indent_level": 1,
+      "is_subtotal": true,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -833.9
+        },
+        {
+          "period_index": 1,
+          "value": 1963.6
+        },
+        {
+          "period_index": 2,
+          "value": -1209.1
+        }
+      ]
+    },
+    {
+      "label": "Net cash flows",
+      "indent_level": 0,
+      "is_subtotal": true,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 31.7
+        },
+        {
+          "period_index": 1,
+          "value": 441.1
+        },
+        {
+          "period_index": 2,
+          "value": -619.8
+        }
+      ]
+    },
+    {
+      "label": "Effect of changes in exchange rates on cash",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 7.5
+        },
+        {
+          "period_index": 1,
+          "value": 7.1
+        },
+        {
+          "period_index": 2,
+          "value": -28.1
+        }
+      ]
+    },
+    {
+      "label": "Net increase (decrease) in cash and cash equivalents",
+      "indent_level": 0,
+      "is_subtotal": true,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 39.2
+        },
+        {
+          "period_index": 1,
+          "value": 448.2
+        },
+        {
+          "period_index": 2,
+          "value": -647.9
+        }
+      ]
+    },
+    {
+      "label": "Cash and cash equivalents at beginning of the year",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 2419.5
+        },
+        {
+          "period_index": 1,
+          "value": 2458.7
+        },
+        {
+          "period_index": 2,
+          "value": 2906.9
+        }
+      ]
+    },
+    {
+      "label": "Cash and cash equivalents at end of the year",
+      "indent_level": 0,
+      "is_subtotal": true,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 2458.7
+        },
+        {
+          "period_index": 1,
+          "value": 2906.9
+        },
+        {
+          "period_index": 2,
+          "value": 2259.0
+        }
+      ]
+    },
+    {
+      "label": "Supplemental Disclosures of Cash Flow Information:",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": true,
+      "values": [
+        {
+          "period_index": 0,
+          "value": null
+        },
+        {
+          "period_index": 1,
+          "value": null
+        },
+        {
+          "period_index": 2,
+          "value": null
+        }
+      ]
+    },
+    {
+      "label": "Interest paid",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -43.7
+        },
+        {
+          "period_index": 1,
+          "value": -55.7
+        },
+        {
+          "period_index": 2,
+          "value": -91.4
+        }
+      ]
+    },
+    {
+      "label": "Income taxes paid",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -126.9
+        },
+        {
+          "period_index": 1,
+          "value": -115.9
+        },
+        {
+          "period_index": 2,
+          "value": -475.0
+        }
+      ]
+    }
+  ],
+  "notes": "",
+  "_source": {
+    "company_slug": "asml",
+    "fiscal_year": 2017,
+    "statement": "cash_flow_statement",
+    "pdf_path": "/Users/yuvrajvirdi/Desktop/saas-dev/take-home-fiscal-ai/data/pdfs/asml/2017_asml-integrated-report-based-on-us-gaap-2017.pdf",
+    "pdf_pages": [
+      103,
+      104
+    ],
+    "matched_header_pattern": "consolidated\\s+statements?\\s+of\\s+cash\\s+flows?",
+    "model": "gpt-5.5",
+    "prompt_sha1": "8ac915cf7c64"
+  }
+}

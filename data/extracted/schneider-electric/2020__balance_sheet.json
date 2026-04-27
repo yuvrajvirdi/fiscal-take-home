@@ -1,0 +1,723 @@
+{
+  "statement": "balance_sheet",
+  "currency": "EUR",
+  "scale": "millions",
+  "periods": [
+    {
+      "label": "Dec. 31, 2020",
+      "end_date": "2020-12-31",
+      "duration_months": 0,
+      "is_restated": false
+    },
+    {
+      "label": "Dec. 31, 2019",
+      "end_date": "2019-12-31",
+      "duration_months": 0,
+      "is_restated": false
+    }
+  ],
+  "line_items": [
+    {
+      "label": "Assets",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": true,
+      "values": [
+        {
+          "period_index": 0,
+          "value": null
+        },
+        {
+          "period_index": 1,
+          "value": null
+        }
+      ]
+    },
+    {
+      "label": "NON-CURRENT ASSETS:",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": true,
+      "values": [
+        {
+          "period_index": 0,
+          "value": null
+        },
+        {
+          "period_index": 1,
+          "value": null
+        }
+      ]
+    },
+    {
+      "label": "Goodwill, net",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 19956.0
+        },
+        {
+          "period_index": 1,
+          "value": 18719.0
+        }
+      ]
+    },
+    {
+      "label": "Intangible assets, net",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 5033.0
+        },
+        {
+          "period_index": 1,
+          "value": 4647.0
+        }
+      ]
+    },
+    {
+      "label": "Property, plant and equipment, net",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 3619.0
+        },
+        {
+          "period_index": 1,
+          "value": 3680.0
+        }
+      ]
+    },
+    {
+      "label": "Investments in associates and joint ventures",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 598.0
+        },
+        {
+          "period_index": 1,
+          "value": 533.0
+        }
+      ]
+    },
+    {
+      "label": "Non-current financial assets",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 776.0
+        },
+        {
+          "period_index": 1,
+          "value": 645.0
+        }
+      ]
+    },
+    {
+      "label": "Deferred tax assets",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 1984.0
+        },
+        {
+          "period_index": 1,
+          "value": 2004.0
+        }
+      ]
+    },
+    {
+      "label": "TOTAL NON-CURRENT ASSETS",
+      "indent_level": 0,
+      "is_subtotal": true,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 31966.0
+        },
+        {
+          "period_index": 1,
+          "value": 30228.0
+        }
+      ]
+    },
+    {
+      "label": "CURRENT ASSETS:",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": true,
+      "values": [
+        {
+          "period_index": 0,
+          "value": null
+        },
+        {
+          "period_index": 1,
+          "value": null
+        }
+      ]
+    },
+    {
+      "label": "Inventories and work in progress",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 2883.0
+        },
+        {
+          "period_index": 1,
+          "value": 2841.0
+        }
+      ]
+    },
+    {
+      "label": "Trade and other operating receivables",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 5626.0
+        },
+        {
+          "period_index": 1,
+          "value": 5953.0
+        }
+      ]
+    },
+    {
+      "label": "Other receivables and prepaid expenses",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 2094.0
+        },
+        {
+          "period_index": 1,
+          "value": 2087.0
+        }
+      ]
+    },
+    {
+      "label": "Current financial assets",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 18.0
+        },
+        {
+          "period_index": 1,
+          "value": 19.0
+        }
+      ]
+    },
+    {
+      "label": "Cash and cash equivalents",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 6895.0
+        },
+        {
+          "period_index": 1,
+          "value": 3592.0
+        }
+      ]
+    },
+    {
+      "label": "TOTAL CURRENT ASSETS",
+      "indent_level": 0,
+      "is_subtotal": true,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 17516.0
+        },
+        {
+          "period_index": 1,
+          "value": 14492.0
+        }
+      ]
+    },
+    {
+      "label": "Assets held for sale & discontinued operations",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": null
+        },
+        {
+          "period_index": 1,
+          "value": 283.0
+        }
+      ]
+    },
+    {
+      "label": "TOTAL ASSETS",
+      "indent_level": 0,
+      "is_subtotal": true,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 49482.0
+        },
+        {
+          "period_index": 1,
+          "value": 45003.0
+        }
+      ]
+    },
+    {
+      "label": "Liabilities",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": true,
+      "values": [
+        {
+          "period_index": 0,
+          "value": null
+        },
+        {
+          "period_index": 1,
+          "value": null
+        }
+      ]
+    },
+    {
+      "label": "EQUITY:",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": true,
+      "values": [
+        {
+          "period_index": 0,
+          "value": null
+        },
+        {
+          "period_index": 1,
+          "value": null
+        }
+      ]
+    },
+    {
+      "label": "Share capital",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 2268.0
+        },
+        {
+          "period_index": 1,
+          "value": 2328.0
+        }
+      ]
+    },
+    {
+      "label": "Additional paid in capital",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 2248.0
+        },
+        {
+          "period_index": 1,
+          "value": 3134.0
+        }
+      ]
+    },
+    {
+      "label": "Retained earnings",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 17648.0
+        },
+        {
+          "period_index": 1,
+          "value": 16034.0
+        }
+      ]
+    },
+    {
+      "label": "Translation reserve",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -1541.0
+        },
+        {
+          "period_index": 1,
+          "value": 65.0
+        }
+      ]
+    },
+    {
+      "label": "Equity attributable to owners of the parent",
+      "indent_level": 1,
+      "is_subtotal": true,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 20623.0
+        },
+        {
+          "period_index": 1,
+          "value": 21561.0
+        }
+      ]
+    },
+    {
+      "label": "Non-controlling interests",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 3104.0
+        },
+        {
+          "period_index": 1,
+          "value": 1579.0
+        }
+      ]
+    },
+    {
+      "label": "TOTAL EQUITY",
+      "indent_level": 0,
+      "is_subtotal": true,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 23727.0
+        },
+        {
+          "period_index": 1,
+          "value": 23140.0
+        }
+      ]
+    },
+    {
+      "label": "NON-CURRENT LIABILITIES:",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": true,
+      "values": [
+        {
+          "period_index": 0,
+          "value": null
+        },
+        {
+          "period_index": 1,
+          "value": null
+        }
+      ]
+    },
+    {
+      "label": "Pensions and other post-employment benefit obligations",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 1708.0
+        },
+        {
+          "period_index": 1,
+          "value": 1806.0
+        }
+      ]
+    },
+    {
+      "label": "Other non-current provisions",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 930.0
+        },
+        {
+          "period_index": 1,
+          "value": 940.0
+        }
+      ]
+    },
+    {
+      "label": "Non-current financial liabilities",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 8196.0
+        },
+        {
+          "period_index": 1,
+          "value": 6405.0
+        }
+      ]
+    },
+    {
+      "label": "Deferred tax liabilities",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 917.0
+        },
+        {
+          "period_index": 1,
+          "value": 1021.0
+        }
+      ]
+    },
+    {
+      "label": "Other non-current liabilities",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 1109.0
+        },
+        {
+          "period_index": 1,
+          "value": 883.0
+        }
+      ]
+    },
+    {
+      "label": "TOTAL NON-CURRENT LIABILITIES",
+      "indent_level": 0,
+      "is_subtotal": true,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 12860.0
+        },
+        {
+          "period_index": 1,
+          "value": 11055.0
+        }
+      ]
+    },
+    {
+      "label": "CURRENT LIABILITIES:",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": true,
+      "values": [
+        {
+          "period_index": 0,
+          "value": null
+        },
+        {
+          "period_index": 1,
+          "value": null
+        }
+      ]
+    },
+    {
+      "label": "Trade and other operating payables",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 4664.0
+        },
+        {
+          "period_index": 1,
+          "value": 4215.0
+        }
+      ]
+    },
+    {
+      "label": "Accrued taxes and payroll costs",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 3413.0
+        },
+        {
+          "period_index": 1,
+          "value": 3147.0
+        }
+      ]
+    },
+    {
+      "label": "Current provisions",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 1000.0
+        },
+        {
+          "period_index": 1,
+          "value": 794.0
+        }
+      ]
+    },
+    {
+      "label": "Other current liabilities",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 1558.0
+        },
+        {
+          "period_index": 1,
+          "value": 1428.0
+        }
+      ]
+    },
+    {
+      "label": "Current debt",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 2260.0
+        },
+        {
+          "period_index": 1,
+          "value": 979.0
+        }
+      ]
+    },
+    {
+      "label": "TOTAL CURRENT LIABILITIES",
+      "indent_level": 0,
+      "is_subtotal": true,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 12895.0
+        },
+        {
+          "period_index": 1,
+          "value": 10563.0
+        }
+      ]
+    },
+    {
+      "label": "Liabilities held for sale & discontinued operations",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": null
+        },
+        {
+          "period_index": 1,
+          "value": 245.0
+        }
+      ]
+    },
+    {
+      "label": "TOTAL EQUITY AND LIABILITIES",
+      "indent_level": 0,
+      "is_subtotal": true,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 49482.0
+        },
+        {
+          "period_index": 1,
+          "value": 45003.0
+        }
+      ]
+    }
+  ],
+  "notes": "",
+  "_source": {
+    "company_slug": "schneider-electric",
+    "fiscal_year": 2020,
+    "statement": "balance_sheet",
+    "pdf_path": "/Users/yuvrajvirdi/Desktop/saas-dev/take-home-fiscal-ai/data/pdfs/schneider-electric/2020-universal-registration-document.pdf",
+    "pdf_pages": [
+      307,
+      308
+    ],
+    "matched_header_pattern": "consolidated\\s+balance\\s+sheets?",
+    "model": "gpt-5.5",
+    "prompt_sha1": "ea59fe1ec467"
+  }
+}

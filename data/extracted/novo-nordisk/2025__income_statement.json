@@ -1,0 +1,381 @@
+{
+  "statement": "income_statement",
+  "currency": "DKK",
+  "scale": "millions",
+  "periods": [
+    {
+      "label": "2025",
+      "end_date": "2025-12-31",
+      "duration_months": 12,
+      "is_restated": false
+    },
+    {
+      "label": "2024",
+      "end_date": "2024-12-31",
+      "duration_months": 12,
+      "is_restated": false
+    },
+    {
+      "label": "2023",
+      "end_date": "2023-12-31",
+      "duration_months": 12,
+      "is_restated": false
+    }
+  ],
+  "line_items": [
+    {
+      "label": "Income statement",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": true,
+      "values": [
+        {
+          "period_index": 0,
+          "value": null
+        },
+        {
+          "period_index": 1,
+          "value": null
+        },
+        {
+          "period_index": 2,
+          "value": null
+        }
+      ]
+    },
+    {
+      "label": "Net sales",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 309064.0
+        },
+        {
+          "period_index": 1,
+          "value": 290403.0
+        },
+        {
+          "period_index": 2,
+          "value": 232261.0
+        }
+      ]
+    },
+    {
+      "label": "Cost of goods sold",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -58788.0
+        },
+        {
+          "period_index": 1,
+          "value": -44522.0
+        },
+        {
+          "period_index": 2,
+          "value": -35765.0
+        }
+      ]
+    },
+    {
+      "label": "Gross profit",
+      "indent_level": 0,
+      "is_subtotal": true,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 250276.0
+        },
+        {
+          "period_index": 1,
+          "value": 245881.0
+        },
+        {
+          "period_index": 2,
+          "value": 196496.0
+        }
+      ]
+    },
+    {
+      "label": "Sales and distribution costs",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -64310.0
+        },
+        {
+          "period_index": 1,
+          "value": -62101.0
+        },
+        {
+          "period_index": 2,
+          "value": -56743.0
+        }
+      ]
+    },
+    {
+      "label": "Research and development costs",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -52039.0
+        },
+        {
+          "period_index": 1,
+          "value": -48062.0
+        },
+        {
+          "period_index": 2,
+          "value": -32443.0
+        }
+      ]
+    },
+    {
+      "label": "Administrative costs",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -5969.0
+        },
+        {
+          "period_index": 1,
+          "value": -5276.0
+        },
+        {
+          "period_index": 2,
+          "value": -4855.0
+        }
+      ]
+    },
+    {
+      "label": "Other operating income and expenses",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -300.0
+        },
+        {
+          "period_index": 1,
+          "value": -2103.0
+        },
+        {
+          "period_index": 2,
+          "value": 119.0
+        }
+      ]
+    },
+    {
+      "label": "Operating profit",
+      "indent_level": 0,
+      "is_subtotal": true,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 127658.0
+        },
+        {
+          "period_index": 1,
+          "value": 128339.0
+        },
+        {
+          "period_index": 2,
+          "value": 102574.0
+        }
+      ]
+    },
+    {
+      "label": "Financial income",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 9660.0
+        },
+        {
+          "period_index": 1,
+          "value": 6198.0
+        },
+        {
+          "period_index": 2,
+          "value": 2945.0
+        }
+      ]
+    },
+    {
+      "label": "Financial expenses",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -6778.0
+        },
+        {
+          "period_index": 1,
+          "value": -7346.0
+        },
+        {
+          "period_index": 2,
+          "value": -845.0
+        }
+      ]
+    },
+    {
+      "label": "Profit before income taxes",
+      "indent_level": 0,
+      "is_subtotal": true,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 130540.0
+        },
+        {
+          "period_index": 1,
+          "value": 127191.0
+        },
+        {
+          "period_index": 2,
+          "value": 104674.0
+        }
+      ]
+    },
+    {
+      "label": "Income taxes",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": -28106.0
+        },
+        {
+          "period_index": 1,
+          "value": -26203.0
+        },
+        {
+          "period_index": 2,
+          "value": -20991.0
+        }
+      ]
+    },
+    {
+      "label": "Net profit",
+      "indent_level": 0,
+      "is_subtotal": true,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 102434.0
+        },
+        {
+          "period_index": 1,
+          "value": 100988.0
+        },
+        {
+          "period_index": 2,
+          "value": 83683.0
+        }
+      ]
+    },
+    {
+      "label": "Earnings per share",
+      "indent_level": 0,
+      "is_subtotal": false,
+      "is_section_header": true,
+      "values": [
+        {
+          "period_index": 0,
+          "value": null
+        },
+        {
+          "period_index": 1,
+          "value": null
+        },
+        {
+          "period_index": 2,
+          "value": null
+        }
+      ]
+    },
+    {
+      "label": "Basic earnings per share (DKK)",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 23.06
+        },
+        {
+          "period_index": 1,
+          "value": 22.67
+        },
+        {
+          "period_index": 2,
+          "value": 18.67
+        }
+      ]
+    },
+    {
+      "label": "Diluted earnings per share (DKK)",
+      "indent_level": 1,
+      "is_subtotal": false,
+      "is_section_header": false,
+      "values": [
+        {
+          "period_index": 0,
+          "value": 23.03
+        },
+        {
+          "period_index": 1,
+          "value": 22.63
+        },
+        {
+          "period_index": 2,
+          "value": 18.62
+        }
+      ]
+    }
+  ],
+  "notes": "Earnings per share line items are presented in DKK per share as labeled, although the table sub-header states DKK million.",
+  "_source": {
+    "company_slug": "novo-nordisk",
+    "fiscal_year": 2025,
+    "statement": "income_statement",
+    "pdf_path": "/Users/yuvrajvirdi/Desktop/saas-dev/take-home-fiscal-ai/data/pdfs/novo-nordisk/2025_novo-nordisk-annual-report-2025.pdf",
+    "pdf_pages": [
+      83,
+      86
+    ],
+    "matched_header_pattern": "^income\\s+statement\\b",
+    "model": "gpt-5.5",
+    "prompt_sha1": "3982bccad26d"
+  }
+}
